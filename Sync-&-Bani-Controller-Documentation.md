@@ -93,6 +93,7 @@ When you receive a Shabad from desktop, the following will be the format of the 
           mangalPosition: 'above', // or below
           verseChange: false,
   }
+```
 
 ## Receive a Ceremony from Desktop
 ```javascript
