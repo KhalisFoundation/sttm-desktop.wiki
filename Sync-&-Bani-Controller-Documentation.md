@@ -3,6 +3,7 @@
 Sangat Sync and Bani controller are ways with which Sttm Desktop and Sttm Web can control each other. This is done through a special Sangat Sync API that can be used by any other app. Once the connection is established successfully desktop can control web (or other hosts) and vice versa
 
 Sync API URL: https://api.sikhitothemax.org
+
 Socket Source: `${SYNC_API_URL}/socket.io/socket.io.js`
 
 When talking about Sangat Sync, we will talk about two kinds of hosts 
