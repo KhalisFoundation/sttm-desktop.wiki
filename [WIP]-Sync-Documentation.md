@@ -45,6 +45,19 @@ The secondary host sends a `request-control` to the primary host. The format for
 }
 ```
 
+## Send a Shabad / Ceremony / Bani to desktop
+When you send a Shabad to desktop, the following will be the format of the data sent that desktop can use with BaniDB API to fetch the required data.
+```javascript
+{
+   type: 'shabad' // Other options: 'ceremony' | 'bani',
+   host: 'sttm-web',
+   pin: 1234,
+   shabadId: 12, /* Other options: instead of shabad Id use key ceremonyID for ceremonies and baniId for bani */
+   verseId: 1234,
+   gurmukhi: 'gurmukhi token of the shabad' // (needed for history store on desktop)
+}
+```
+
 ## Receive a Shabad from desktop
 When you receive a Shabad from desktop, the following will be the format of the data received that you can use with BaniDB API to fetch the required data.
 ```javascript
@@ -69,17 +82,24 @@ When you receive a Shabad from desktop, the following will be the format of the 
 }
 ```
 
-## Send a Shabad / Ceremony / Bani to desktop
-When you send a Shabad to desktop, the following will be the format of the data sent that desktop can use with BaniDB API to fetch the required data.
+## Receive a Bani from Desktop
 ```javascript
 {
-   type: 'shabad' // Other options: 'ceremony' | 'bani',
-   host: 'sttm-web',
-   pin: 1234,
-   shabadId: 12, /* Other options: instead of shabad Id use key ceremonyID for ceremonies and baniId for bani */
-   verseId: 1234,
-   gurmukhi: 'gurmukhi token of the shabad' // (needed for history store on desktop)
+          host: 'sttm-desktop',
+          type: 'bani',
+          id: 1,
+          highlight: 2345,
+          baniLength: 'extra-long', // or long | medium | short
+          mangalPosition: 'above', // or below
+          verseChange: false,
+  }
+
+## Receive a Ceremony from Desktop
+```javascript
+{
+          host: 'sttm-desktop',
+          type: 'ceremony',
+          id: ceremonyID,
+          highlight: 2345,
+          verseChange: false,
 }
-```
-
-
