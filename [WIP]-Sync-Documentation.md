@@ -1,25 +1,36 @@
 # Sangat Sync & Bani Controller
 
-Sangat Sync and Bani controller are ways with which Sttm Desktop and Sttm Web can control each other. This is done through a special Sangat Sync API that can be used by any other app to be controlled by or control the desktop software. 
+Sangat Sync and Bani controller are ways with which Sttm Desktop and Sttm Web can control each other. This is done through a special Sangat Sync API that can be used by any other app. Once the connection is established successfully desktop can control web (or other hosts) and vice versa
 
-Sync API URL : https://api.sikhitothemax.org
+Sync API URL: https://api.sikhitothemax.org
 Socket Source: `${SYNC_API_URL}/socket.io/socket.io.js`
 
-## Initiate Sync
-Path: ``${SYNC_API_URL}/sync/begin/${host}`
-Where `host` is user Id.
-
-## End Sync
-Path: `${SYNC_API_URL}/sync/end/${namespaceString}`
+When talking about Sangat Sync, we will talk about two kinds of hosts 
+* **Primary host / Desktop** -  The primary host is the one that generates namespace string and pin code so that all other secondary hosts can connect to it. In our case it's desktop, that's the primary host.
+* **Secondary host** - which could be web, sunder-gutka, iGurbani, or any other app.
 
 ## The `data` Event
-There is only one event that we listen to or emit. This event is called `data`. Refer SikhiToTheMax API for more details on that. For this documentation, all we need to know is that all our socket `emit`s and `on`s will be using the event name as 'data'. Type and host is what differentiate these events when coming from multiple devices or when they are intended for different purposes.
+There is only one event that we emit and listen to. This event is called `data`. Refer SikhiToTheMax API for more details on that. For this documentation, all we need to know is that all our socket `emit`s and `on`s will be using the event name as 'data'.
+
+## Generate namespace String and Pin on Primary Host (Desktop) 
+First of all desktop requests API to generate a 6-word random alphabetic string. This string is called the namespace string. The API request looks like this
+``` javascript
+const result = await request(`${SYNC_API_URL}/sync/begin/${host}`);
+```
+After getting namespace string from API, a 4 digit numeric pin is generated on the desktop. 
+
+This step needs to be done only on the Desktop. If you are trying to merely connect a secondary host with Desktop, you don't need to perform this step.
+
+After pin and namespace string is generated on desktop, the
+
 
 ## Send Request with Pin
-Web or any other host send a `request-control`. The format for that is
+The secondary host sends a `request-control` to the primary host. The format for that is
+`URL: ${SYNC_API_URL}/${namesapceString}
+
 ```javascript
 {
-   host: 'sttm-web' | 'sunder-gutka' | more...?
+   host: 'sttm-web' | 'sunder-gutka' 
    type: 'request-control'
    pin: 1234 
 }
@@ -34,16 +45,41 @@ Web or any other host send a `request-control`. The format for that is
 }
 ```
 
-## Receive a shabad from desktop
-When you receive a shabad from desktop, following will be the format of the data received that you can use with BaniDB API to fetch required data.
+## Receive a Shabad from desktop
+When you receive a Shabad from desktop, the following will be the format of the data received that you can use with BaniDB API to fetch the required data.
 ```javascript
 {
    type: 'shabad',
    host: 'sttm-desktop',
-   id: currentShabad.id,
-   shabadid: currentShabad.id, // @deprecated
-   highlight: highlightId,
-   homeId: homeId,
+   id: 12,
+   highlight: 1234,
+   homeId: 1234,
 }
 ```
+
+## Receive a Verse Change in shabad from desktop
+When you receive a Shabad from desktop, the following will be the format of the data received that you can use with BaniDB API to fetch the required data.
+```javascript
+{
+   type: 'shabad',
+   host: 'sttm-desktop',
+   id: 12,
+   highlight: 1234,
+   verseChange: true,
+}
+```
+
+## Send a Shabad / Ceremony / Bani to desktop
+When you send a Shabad to desktop, the following will be the format of the data sent that desktop can use with BaniDB API to fetch the required data.
+```javascript
+{
+   type: 'shabad' // Other options: 'ceremony' | 'bani',
+   host: 'sttm-web',
+   pin: 1234,
+   shabadId: 12, /* Other options: instead of shabad Id use key ceremonyID for ceremonies and baniId for bani */
+   verseId: 1234,
+   gurmukhi: 'gurmukhi token of the shabad' // (needed for history store on desktop)
+}
+```
+
 
