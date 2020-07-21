@@ -70,7 +70,7 @@ When you send a Shabad to desktop, the following will be the format of the data 
 ```
 ## Send a Bani to desktop
 
-``````javascript
+```javascript
 {
    type: 'bani',
    host: 'sttm-web',
