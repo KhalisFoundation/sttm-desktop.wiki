@@ -95,7 +95,7 @@ When you send a Shabad to desktop, the following will be the format of the data 
 ```
 **Why `lineCount`?**
 
-Sometimes in ceremonies or compiled banis, same verse can appear twice a.k.a two verses with the same verseID. At such time the verse ID won't be sufficient to target a unique verse. So we count the line number. The first verse of opened shabad/bani/ceremony has `lineCount` 1, and 4th verse in a shabad would have `lineCount` as 4. `line Count` increments with each verse in shabad (even if the same verse is repeated twice) which provides us with a unique position of each verse, irrespective of its verseID. 
+Sometimes in ceremonies or compiled banis, same verse can appear twice a.k.a two verses with the same verseID. At such time the verse ID won't be sufficient to target a unique verse. So we count the line number. The first verse of opened shabad/bani/ceremony has `lineCount` 1, and 4th verse in a shabad would have `lineCount` as 4. `lineCount` increments with each verse in shabad (even if the same verse is repeated twice) which provides us with a unique position of each verse, irrespective of its verseID. 
 
 
 ## Receive a Shabad from desktop
