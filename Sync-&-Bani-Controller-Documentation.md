@@ -46,16 +46,36 @@ The secondary host sends a `request-control` to the primary host. The format for
 }
 ```
 
-## Send a Shabad / Ceremony / Bani to desktop
+## Send a Shabad  to desktop
 When you send a Shabad to desktop, the following will be the format of the data sent that desktop can use with BaniDB API to fetch the required data.
 ```javascript
 {
    type: 'shabad' // Other options: 'ceremony' | 'bani',
    host: 'sttm-web',
    pin: 1234,
-   shabadId: 12, /* Other options: instead of shabad Id use key ceremonyID for ceremonies and baniId for bani */
+   shabadId: 12, 
    verseId: 1234,
    gurmukhi: 'gurmukhi token of the shabad' // (needed for history store on desktop)
+}
+```
+## Send a Ceremony to desktop
+```javascript
+{
+   type: 'ceremony' ,
+   host: 'sttm-web',
+   pin: 1234,
+   ceremonyId: 12, 
+   verseId: 1234,
+}
+```
+## Send a Bani to desktop
+
+``````javascript
+{
+   type: 'bani',
+   host: 'sttm-web',
+   pin: 1234,
+   baniId: 12, 
 }
 ```
 
@@ -63,23 +83,24 @@ When you send a Shabad to desktop, the following will be the format of the data 
 When you receive a Shabad from desktop, the following will be the format of the data received that you can use with BaniDB API to fetch the required data.
 ```javascript
 {
-   type: 'shabad',
-   host: 'sttm-desktop',
-   id: 12,
-   highlight: 1234,
-   homeId: 1234,
+        type: 'shabad',
+        host: 'sttm-desktop',
+        id: ShabadID,
+        highlight: LineID,
+        homeId: LineID,
+        verseChange: false,
 }
 ```
 
-## Receive a Verse Change in shabad from desktop
-When you receive a Shabad from desktop, the following will be the format of the data received that you can use with BaniDB API to fetch the required data.
+## Receive a Verse Change  from desktop
+
 ```javascript
 {
-   type: 'shabad',
-   host: 'sttm-desktop',
-   id: 12,
-   highlight: 1234,
-   verseChange: true,
+        host: 'sttm-desktop',
+        type: 'shabad', // or 'bani' or '
+        id: 1,
+        highlight: 2345,
+        verseChange: true,
 }
 ```
 
@@ -101,7 +122,8 @@ When you receive a Shabad from desktop, the following will be the format of the 
 {
           host: 'sttm-desktop',
           type: 'ceremony',
-          id: ceremonyID,
+          id: 1,
           highlight: 2345,
           verseChange: false,
 }
+```
