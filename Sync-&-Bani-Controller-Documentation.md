@@ -79,6 +79,24 @@ When you send a Shabad to desktop, the following will be the format of the data 
 }
 ```
 
+## Send a verse change to Desktop
+
+```
+{
+      host: 'sttm-web',
+      type: 'shabad', // or 'ceremony' | 'bani'
+      pin: 1234
+      ceremonyId: 12, //ceremony ID or null, null when its not a ceremony ID
+      baniId: 10, //baniID or null , null when its not a bani ID
+      shabadId: 456,
+      verseId: 4567,
+      lineCount: 123,
+}
+```
+**Why `lineCount`?**
+Sometimes in ceremonies or compiled banis, same verse can appear twice a.k.a two verses with the same verseID, at that time the verse ID won't work the way we intend it to. So we count the line number. The first line of opened shabad has `lineCount` 1, and 4th verse in a shabad would have `lineCount` as 4. `line Count` increments with each verse in shabad (even if the same verse is repeated twice) which provides us a unique position of each verse, irrespective of its verseID. 
+
+
 ## Receive a Shabad from desktop
 When you receive a Shabad from desktop, the following will be the format of the data received that you can use with BaniDB API to fetch the required data.
 ```javascript
