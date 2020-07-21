@@ -79,7 +79,7 @@ When you send a Shabad to desktop, the following will be the format of the data 
 }
 ```
 
-## Send a verse change to Desktop
+## Send a verse change to Desktop (BETA - might change)
 
 ```
 {
