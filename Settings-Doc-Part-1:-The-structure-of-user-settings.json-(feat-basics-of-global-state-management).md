@@ -33,7 +33,7 @@ const {setAdminPin, setCode} = useStoreActions(actions => actions.baniController
 ```
 The above will work only if you have the root component wrapped in the state object. To get more info on how easy-peasy state management works, follow [https://easy-peasy.now.sh/](https://easy-peasy.now.sh/)
 
-## Creating settings through user-settings.json
+## Structure of user-settings.json
 
 We can think of settings as a state that persists AKA the state that remains saved in a file (user-data-path/user-data.json). 
 
@@ -139,7 +139,7 @@ Range type renders as a slider. If type is range you need to give  `max`, `min` 
     },
 ```
 
-Dropdown renders a drop down of options. You need to give `options` object along with it.
+Dropdown renders a drop-down of options. You need to give the `options` object along with it.
 
 #### Switch
 
