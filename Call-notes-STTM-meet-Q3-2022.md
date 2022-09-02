@@ -1,3 +1,27 @@
+# 02 September
+
+## Last week
+* 9.0.5 feedback fixes ✅
+* Show sttm menu in pi ✅
+* CI/CD pipeline for automated builds of pi⌛
+* Create SSO demo electron app with github oauth⌛
+* Create timeline for SSO milestone 
+* QA 9.1.0 and fix bugs 🛑
+
+## Next week
+* 9.0.5 production release after QA passed.
+
+* CI/CD pipeline for automated builds of pi
+* Send builds of 9.1.0 for QA
+
+* Update timeline for SSO milestone
+* Complete SSO demo electron app with github oauth
+
+## Blockers
+* No Blocker
+
+---
+
 # 26 August
 
 ## Last week
