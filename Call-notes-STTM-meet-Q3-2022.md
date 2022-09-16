@@ -1,3 +1,21 @@
+# 16 September
+
+## Last week
+* 9.0.5 production release after QA passed. ✅
+* CI/CD pipeline for automated builds of pi 🛑
+* Send builds of 9.1.0 for QA 🛑
+* Update timeline for SSO milestone 
+* Complete SSO demo electron app with github oauth
+
+## Next week
+* Research and put a proposal of making sttm-desktop compatible with realm and raspbian OS
+* Send the 9.1.0 builds for QA
+* Add menu in 9.1.0 for linux
+
+## Blockers
+* No Blocker
+
+
 # 02 September
 
 ## Last week
