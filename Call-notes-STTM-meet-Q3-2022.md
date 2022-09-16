@@ -4,13 +4,14 @@
 * 9.0.5 production release after QA passed. ✅
 * CI/CD pipeline for automated builds of pi 🛑
 * Send builds of 9.1.0 for QA 🛑
-* Update timeline for SSO milestone 
-* Complete SSO demo electron app with github oauth
+* Update timeline for SSO milestone - ✅
+* Complete SSO demo electron app with github oauth - 🛑 Browser window creating issue
 
 ## Next week
 * Research and put a proposal of making sttm-desktop compatible with realm and raspbian OS
 * Send the 9.1.0 builds for QA
 * Add menu in 9.1.0 for linux
+* SSO Dummy app with github oauth - Resolve issue with browser window
 
 ## Blockers
 * No Blocker
