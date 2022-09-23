@@ -1,3 +1,20 @@
+# 23 September
+
+## Last week
+* Research and put a proposal of making sttm-desktop compatible with realm and raspbian OS ⌛
+* QA the 9.1.0 builds ✅
+* Add menu in 9.1.0 for linux ✅
+* SSO Dummy app with github oauth - Resolve issue with browser window ✅
+
+## Next week
+* Research and put a proposal of making sttm-desktop compatible with realm and raspbian OS 
+* Beta release 9.1.0
+* SSO Authentication part
+* SCSS refactor plan
+
+## Blockers
+* SSO registration is blocked for sttm-desktop, waiting on its resolve to work further on SSO implementation.
+
 # 16 September
 
 ## Last week
