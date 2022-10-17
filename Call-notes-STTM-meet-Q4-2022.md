@@ -1,3 +1,24 @@
+# 17 October
+
+## Last week
+* Create a scope for next sttm-desktop version ✅
+* Dev QA & Review 9.1.0 PR ⌛
+* Beta release 9.1.0 🛑
+* SCSS Refactor 🛑
+
+## Next Week
+* Get the desktop app registered on SSO server
+* Resolve the comments in 9.1.0 changes
+* Release desktop app on mac App store 
+* Chromecast bugs #1670 , #1671, #1672, #1673
+
+## Blockers
+* SSO registration is blocked for sttm-desktop, waiting on its resolve to work further on SSO implementation.
+
+
+***
+
+
 # 07 October
 
 ## Last week
