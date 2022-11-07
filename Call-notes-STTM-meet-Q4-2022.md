@@ -1,3 +1,21 @@
+# 4 November
+
+## Last week
+* Get the desktop app registered on SSO server - In progress
+* Beta release 9.1.0 - Blocked because of Anand karaj PR 
+* Chromecast bugs #1672, #1673 :hourglass: In progress
+
+
+## Next Week
+* Push the discussion and registration of app on SSO server
+* Review and merge 9.1.0 and send for beta testing
+* Refactor or find a way to include CSS styles on chromecast
+* Work on feedbacks of favorite shabad functionality
+
+## Blockers
+
+---
+
 # 21 October
 
 ## Last week
