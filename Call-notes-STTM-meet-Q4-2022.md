@@ -13,6 +13,7 @@
   - Add button for login in UI
   - Code blindly for SSO auth and replace the app url for auth when app is registered 
 * Refactor or find a way to include CSS styles on chromecast
+* Handle all the deps PR opened by Github bot
 
 ## Blockers
 * SSO application registration 
