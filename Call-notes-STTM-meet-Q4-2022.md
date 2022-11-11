@@ -1,3 +1,24 @@
+# 11 November
+
+## Last week
+* Push the discussion and registration of app on SSO server :red_circle: 
+* Review and merge 9.1.0 and send for beta testing :hourglass:  
+* Refactor or find a way to include CSS styles on chromecast :hourglass: 
+* Work on feedbacks of favorite shabad functionality :heavy_check_mark: 
+
+## Next Week
+* Merge 9.1.0 to master (beta release)
+* SSO registration and authentication 
+  - Understand the flow of SSO oAuth from sttmw
+  - Add button for login in UI
+  - Code blindly for SSO auth and replace the app url for auth when app is registered 
+* Refactor or find a way to include CSS styles on chromecast
+
+## Blockers
+* SSO application registration 
+
+---
+
 # 4 November
 
 ## Last week
