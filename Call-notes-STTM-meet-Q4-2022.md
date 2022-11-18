@@ -1,3 +1,28 @@
+# 18 November
+
+## Last week
+* Merge 9.1.0 to master (beta release) 🛑 // blocked on linting error
+* SSO registration and authentication 
+  - Understand the flow of SSO oAuth from sttm-web ✅
+  - Add button for login in UI 🛑
+  - Code blindly for SSO auth and replace the app url for auth when app is registered ⌛
+* Refactor or find a way to include CSS styles on chromecast ⌛
+* Handle all the deps PR opened by Github bot ✅
+
+## Next Week
+9.1.0
+* Resolve the linting errors
+
+9.2.0
+* Run the simple SAML php 
+* Create php at SP metadata parser
+* Code the UI for SSO
+
+Others
+* Figure out the pending PRs in chromecast repo.
+* Talk to Inder veerji about next steps in Gurbani Chat app.
+
+---
 # 11 November
 
 ## Last week
