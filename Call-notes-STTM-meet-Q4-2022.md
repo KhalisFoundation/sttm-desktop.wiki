@@ -1,3 +1,31 @@
+# 25 November
+
+## Last week
+9.1.0
+* Resolve the linting errors ✅
+
+9.2.0
+* Run the simple SAML php ✅
+* Create php at SP metadata parser 🛑
+* Code the UI for SSO 🛑
+
+Others
+* Figure out the pending PRs in chromecast repo. 🛑
+* Talk to Inder veerji about next steps in Gurbani Chat app. ✅
+
+## Next Week
+9.1.0
+* Beta release 9.1.0
+
+9.2.0
+* Create php at SP metadata parser 
+* Code the UI for SSO 
+
+Others
+* Figure out the pending PRs in chromecast repo. 
+* SCSS refactor
+
+---
 # 18 November
 
 ## Last week
