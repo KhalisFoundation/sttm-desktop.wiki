@@ -1,3 +1,31 @@
+# 02 December
+
+## Last week
+9.1.0
+* Beta release 9.1.0 🛑 // blocked on linting errors, not reproducable on local machine
+
+9.2.0
+* Create php at SP metadata parser 
+* Code the UI for SSO ⌛
+
+Others
+* Figure out the pending PRs in chromecast repo. 
+* SCSS refactor
+
+## Next Week
+9.1.0
+* Push another alpha release for 9.1.0 with linting error fix
+* Beta release 9.1.0
+
+9.2.0
+* Create php at SP metadata parser 
+* Code the UI for SSO
+
+Others
+* Debug the chromecast issues
+* Update release Milestones
+
+
 # 25 November
 
 ## Last week
