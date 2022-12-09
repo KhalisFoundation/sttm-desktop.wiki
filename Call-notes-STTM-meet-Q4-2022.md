@@ -1,3 +1,32 @@
+# 09 December
+
+## Last week
+9.1.0
+* Push another alpha release for 9.1.0 with linting error fix ✅
+* Beta release 9.1.0 🛑 blocked on travis error
+
+9.2.0
+* Create php at SP metadata parser ✅
+* Code the UI for SSO ⌛
+
+Others
+* Debug the chromecast issues ⌛
+* Update release Milestones ⌛
+
+## Next Week
+9.1.0
+* Fix the travis error and Beta release 9.1.0 
+
+9.2.0
+* Code the UI for SSO 
+* Deploy the SSO SP for sttm-desktop
+* Figure out a way to communicate between express app and sttm-desktop
+
+Others
+* Debug the chromecast issues 
+* Update release Milestones 
+
+
 # 02 December
 
 ## Last week
