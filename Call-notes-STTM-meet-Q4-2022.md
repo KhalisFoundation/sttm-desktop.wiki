@@ -1,3 +1,31 @@
+# 16 December
+
+## Last week
+9.1.0
+* Fix the travis error and Beta release 9.1.0 ✅
+
+9.2.0
+* Code the UI for SSO ⌛
+* Deploy the SSO SP for sttm-desktop 🛑
+* Figure out a way to communicate between express app and sttm-desktop 🛑
+
+Others
+* Debug the chromecast issues ✅
+* Update release Milestones ⌛
+
+
+## Next Week
+
+9.1.0
+* QA fixes (if any)
+
+9.2.0
+* Deploy SSO SP app
+* Figure out a way to communicate between express app and sttm-desktop app
+* SSO login UI
+
+--
+
 # 09 December
 
 ## Last week
