@@ -1,3 +1,26 @@
+# 23 December
+
+## Last week
+9.1.0
+* QA fixes (if any) ✅
+
+9.2.0
+* Deploy SSO SP app 
+* Figure out a way to communicate between express app and sttm-desktop app ⌛
+* SSO login UI ✅
+
+## Next Week
+9.1.0
+* 9.1.0 - Beta release 
+
+9.2.0
+* Deploy SSO SP app 
+* Figure out a way to communicate between express app and sttm-desktop app 
+
+Blockers
+* Blocked on SSO app registration 
+
+
 # 16 December
 
 ## Last week
