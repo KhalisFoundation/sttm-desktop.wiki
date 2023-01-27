@@ -1,3 +1,38 @@
+# 27 January
+
+## Last Week
+9.1.0
+* 9.1.0 - Production release ✅
+* Mac build signing ⌛
+
+9.1.1
+* Sttm-chromecast fixes ✅
+* Subtitle feature ⌛
+
+9.2.0
+* Connection between Khalis SSO SP and IDP ✅
+* Merge fav shabad PR with SSO UI 🛑
+* Test and run SSO api from sttm-web code ✅
+
+## Next Week
+9.1.1
+* Subtitle feature 
+* Alpha release
+* RPi automated build
+* Mac build signing
+* Review existing PRs
+* Deploy chromecast fixes to production
+
+9.2.0
+* SSO connection between sttm-desktop and IDP via SP
+* Send updated server config
+* Setup a database connection
+* Fetch favourite shabad from database
+
+Blockers
+* Need access to deploy chromecast fix
+___________
+
 # 20 January
 
 ## Last Week
