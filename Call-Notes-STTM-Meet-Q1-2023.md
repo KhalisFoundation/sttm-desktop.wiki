@@ -1,3 +1,36 @@
+# 3 Feb
+
+## Last Week
+9.1.1
+* Subtitle feature ⌛
+* Alpha release 🛑
+* RPi automated build ⌛
+* Mac build signing ✅
+* Review existing PRs ✅
+* Deploy chromecast fixes to production 🛑
+
+9.2.0
+* SSO connection between sttm-desktop and IDP via SP 🛑
+* Send updated server config ✅
+* Setup a database connection 🛑
+* Fetch favourite shabad from database 🛑
+
+## Next Week
+9.1.1
+* Subtitle feature 
+* Alpha release 
+* RPi automated build 
+* Deploy chromecast fixes to production 
+
+9.2.0
+* SSO connection between sttm-desktop and IDP via SP
+* Setup a database connection 
+* CRUD functionality for favourite shabad from database 
+
+Blockers
+* Waiting on updated SSO config in server
+___________
+
 # 27 January
 
 ## Last Week
