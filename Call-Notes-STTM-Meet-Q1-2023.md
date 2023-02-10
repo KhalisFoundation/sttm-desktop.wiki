@@ -1,3 +1,33 @@
+# 10 Feb
+
+## Last Week
+9.1.1
+* Subtitle feature ⌛
+* Alpha release ⌛
+* RPi automated build ⌛
+* Deploy chromecast fixes to production ✅
+* Mac Sign build ✅
+
+9.2.0
+* SSO connection between sttm-desktop and IDP via SP ✅
+* Setup a database connection 🛑
+* CRUD functionality for favourite shabad from database 🛑
+
+## Next Week
+9.1.1
+* Subtitle feature
+* Rpi automated build
+* Alpha release
+
+9.2.0
+* Setup a database connection
+* CRUD functionality for fav shabad
+* Alpha release
+
+Blockers
+* No blockers
+___________
+
 # 3 Feb
 
 ## Last Week
