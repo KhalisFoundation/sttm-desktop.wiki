@@ -1,3 +1,31 @@
+# 17 feb
+
+## Last week
+9.1.1
+* Subtitle feature ✅
+* Rpi automated build 🛑
+* Alpha release ⌛
+
+9.2.0
+* Setup a database connection ✅
+* CRUD functionality for fav shabad ⌛
+* Alpha release ⌛
+
+## Next week
+9.1.1
+* Mac code sign creds on Travis CI
+* Get subtitle PR reviewed
+* Alpha release
+* Beta release
+
+9.2.0
+* CRUD functionality for fav shabad
+* Fav shabad backend
+* Alpha release
+
+Blockers:
+No blocker
+
 # 10 Feb
 
 ## Last Week
