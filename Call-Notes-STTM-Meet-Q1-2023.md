@@ -1,3 +1,32 @@
+# 24 feb
+
+## Last week
+9.1.1
+* Mac code sign creds on Travis CI ⌛ 
+* Get subtitle PR reviewed ⌛ 
+* Alpha release 🔴 
+* Beta release 🛑 
+
+9.2.0
+* CRUD functionality for fav shabad ✅
+* Fav shabad backend ✅
+* SP Alpha release 🛑
+
+
+## Next week
+9.1.1
+* Mac code sign creds on Travis CI 
+* Get subtitle PR reviewed 
+* Alpha release 
+
+9.2.0
+* Generate & update Metadata
+* Link SP with sttm-desktop app (fav shabad functionality)
+* SP Alpha release 
+
+Blockers:
+Get access to production server for SP
+
 # 17 feb
 
 ## Last week
