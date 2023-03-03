@@ -1,3 +1,35 @@
+# 3 March
+
+## Last week
+9.1.1
+* Mac code sign creds on Travis CI 🛑 
+* Get subtitle PR reviewed ✅
+* Appvoyer certificate sign ⌛
+* Fixed spacebar key issue ✅   
+* Alpha release 🛑 
+
+9.2.0
+* Generate & update Metadata ✅ 
+* Link SP with sttm-desktop app (fav shabad functionality) 🛑 
+* SP Alpha release 🛑 
+* SSO integration with app ⌛ 
+* Fixed bug in fav shabad ✅ 
+
+## Next week
+9.1.0
+* Fix issues in Travis and Appvoyer
+* Alpha and Beta Release
+
+9.2.2
+* SSO integration with app
+* Link sso sp server with fav shabad
+* Alpha Release
+
+Blockers:
+* Travis build 
+
+---
+
 # 24 feb
 
 ## Last week
