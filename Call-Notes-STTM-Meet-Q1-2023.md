@@ -1,3 +1,31 @@
+# 17 March
+
+## Last week
+9.1.1
+* Fix issues in Travis and Appvoyer ⌛
+* Alpha and Beta Release 🛑
+
+9.2.0
+* SSO integration with app ✅
+* Link sso sp server with fav shabad ⌛
+* Alpha Release 🛑
+
+## Next week
+9.1.1
+* Fix issues in Travis and Appvoyer 
+* Alpha Release 
+
+9.2.0
+* Link sso sp server with fav shabad 
+* Alpha Release 
+
+And, research on RPi Build automation
+
+
+Blockers:
+- No blockers
+
+
 # 3 March
 
 ## Last week
