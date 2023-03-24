@@ -1,3 +1,34 @@
+# 24 March
+
+## Next week
+9.1.1
+* Fix issues in Travis and Appvoyer ✅ 
+* Alpha Release ✅ 
+
+9.2.0
+* Link sso sp server with fav shabad ✅ 
+* Alpha Release ⌛ (Will be done after MAS release)
+* Link Service Provider with Application ⌛
+  - Work on Deep link
+
+And, research on RPi Build automation 🕐 
+
+## Next week
+9.2.0
+* Link Service Provider with Application ⌛ 
+  - Work on Deep link 
+* Show fav shabad in app
+
+Misc
+* Publish build on MAS (Mac App Store)
+* Setup CI/CD with MAS
+ 
+
+Blockers:
+- No blockers
+
+---
+
 # 17 March
 
 ## Last week
