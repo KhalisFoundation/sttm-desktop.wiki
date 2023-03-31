@@ -1,3 +1,36 @@
+# 31 March
+
+## Next week
+9.1.1 
+* QA fixes ✅
+
+9.2.0
+* Link Service Provider with Application ⌛
+  - Work on Deep link ⌛
+* Show fav shabad in app ⌛
+
+Misc
+* Publish build on MAS (Mac App Store) ⌛
+* Setup CI/CD with MAS ⌛
+
+## Next week
+9.1.1
+* Production release 
+
+9.2.0
+* Link Service Provider with Application 
+  - Work on Deep link 
+* Show fav shabad in app
+
+Misc
+* Publish build on MAS (Mac App Store)
+* Setup CI/CD with MAS
+ 
+Blockers:
+- No blockers
+
+---
+
 # 24 March
 
 ## Next week
