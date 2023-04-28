@@ -1,3 +1,34 @@
+# 28 April
+
+## Last week
+9.1.1
+* Production release ✅
+
+9.2.0
+* Alpha release 🛑
+* Fix bug in SSO API ✅
+
+Misc
+* Setup CI/CD with MAS ⌛
+
+9.1.2
+* Fix scroll issue in Asa di waar
+ 
+## Next week
+9.1.2
+* Setup CI/CD with MAS
+* Enable eslint
+* Change Universal Analytics to Ga4
+
+9.2.0
+* Submit SSO PR for review
+
+Misc
+* Setup update workflow for Mac App store
+
+
+---
+
 # 21 April
 
 ## Last week
