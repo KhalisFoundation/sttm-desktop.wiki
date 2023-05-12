@@ -1,3 +1,35 @@
+# 12 May
+
+## Last week
+9.1.2
+* Setup CI/CD with MAS ⌛
+* Enable eslint ✅
+* Change Universal Analytics to Ga4 ✅
+* Review Asa di vaar and other pending reviews ✅
+* Alpha release 🛑
+
+9.2.0
+* Submit SSO PR for review ✅
+
+Misc
+* Setup update workflow for Mac App store 🛑
+
+## Next week
+9.1.2
+* Setup CI/CD with MAS
+* Alpha release 
+
+9.2.0
+* SSO UI changes
+  - Design the login page in SP API
+  - Move the login button below
+  - Login dialog content change
+
+Misc
+* Setup update workflow for Mac App store
+
+---
+
 # 05 May
 
 ## Last week
