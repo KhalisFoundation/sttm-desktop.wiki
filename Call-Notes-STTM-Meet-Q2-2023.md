@@ -1,3 +1,39 @@
+# 19 May
+
+## Last week
+9.1.2
+* Setup CI/CD with MAS ⌛
+* Alpha release 🛑
+* Inifinite scroll in search results ✅
+* Quick tray improvements⌛
+* Move misc slides to quick tray ⌛
+
+9.2.0
+* SSO UI changes
+  - Design the login page in SP API ⌛
+  - Move the login button below ✅
+  - Login dialog content change ✅
+
+Misc
+* Setup update workflow for Mac App store 🛑
+
+
+## Next week
+9.1.2
+* PR reviewzs
+* Quick tray improvements
+* Move misc slides to quick tray 
+* Alpha release 
+
+9.2.0
+* SSO UI changes
+  - Design the login page in SP API
+
+Misc
+* Setup update workflow for Mac App store
+
+---
+
 # 12 May
 
 ## Last week
