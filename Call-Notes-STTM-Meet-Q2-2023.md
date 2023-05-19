@@ -23,6 +23,7 @@ Misc
 * PR reviewzs
 * Quick tray improvements
 * Move misc slides to quick tray 
+* Dhan guru slides redesign
 * Alpha release 
 
 9.2.0
