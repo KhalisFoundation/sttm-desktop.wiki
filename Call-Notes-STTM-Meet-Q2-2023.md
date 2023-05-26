@@ -1,3 +1,35 @@
+# 26 May
+## Last week
+9.1.2
+* PR reviews ⌛
+* Quick tray improvements  ✅
+* Move misc slides to quick tray ✅
+* Dhan guru slides redesign ✅
+* Alpha release ⌛
+
+9.2.0
+* SSO UI changes 
+  - Design the login page in SP API 🛑
+
+Misc
+* Setup update workflow for Mac release ✅
+
+
+## Next week
+9.1.2
+* PR reviews
+* Alpha release 
+* Production release
+
+9.2.0
+* SSO UI changes
+  - Design the login page in SP API
+
+9.1.3 
+* Plan the next release
+
+--
+
 # 19 May
 
 ## Last week
@@ -15,7 +47,7 @@
   - Login dialog content change ✅
 
 Misc
-* Setup update workflow for Mac App store 🛑
+* Setup update workflow for Mac release 🛑
 
 
 ## Next week
