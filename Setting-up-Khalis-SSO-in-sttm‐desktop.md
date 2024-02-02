@@ -55,11 +55,11 @@ const userData = response.json().then((data) => data);
 ```
 {
    email: "abc@xyz.com",
-   exp: ,
    firstname: "John",
-   iat: 
-   lastname: "Doe"
-   nameID: ""
+   lastname: "Doe",
+   exp: <token expiration>,
+   iat: <token generation time>,
+   nameID: "",
    nameIDFormat: ""
 }
 ```
