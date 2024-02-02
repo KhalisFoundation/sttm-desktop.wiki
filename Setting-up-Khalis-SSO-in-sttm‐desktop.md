@@ -24,15 +24,17 @@ Upon successful login, the user will be redirected to the specified redirect URL
 
 For instance, in the case of sttm-desktop, the redirect URL is: `sttm-desktop://login`
 
-Since sttm-desktop is a desktop application, we utilize a [custom protocol](https://www.electronjs.org/docs/latest/api/protocol) for the redirect URL, as per the ElectronJS framework.
+**Ensure that you include the complete URL, along with the protocol**, when specifying the value of the redirect URL. For instance, if it's a web application, the redirect URL should begin with either `http://domain.com/` or `https://domain.com/`
+
+Since sttm-desktop is a desktop application, we utilize a [custom protocol](https://www.electronjs.org/docs/latest/api/protocol) `sttm-desktop://` for the redirect URL.
 <br><br>
 
 **Step 2: Saving the User Token**
 
 Following a successful login, the service provider will navigate to the redirect URL specified in Step 1.<br>
-The user token will be transmitted as a parameter named 'token'.
+The user token will be transmitted as a parameter named `token`.
 
-For instance, in the case of sttm-desktop, the service provider will redirect to the following URL: `sttm-desktop://login?token={user_token_here}`
+For instance, in the case of sttm-desktop, the service provider will redirect to the following URL:<br> `sttm-desktop://login?token={user_token_here}`
 
 Retrieve the token from the above URL and ensure it is securely stored within the app.
 
