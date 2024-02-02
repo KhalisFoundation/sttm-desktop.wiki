@@ -2,10 +2,10 @@
 After logging in with Khalis SSO, users gain access to shared user data, which is currently utilized by both sttm-desktop and sttm-web. We have the 'Favourite shabad' functionality, which is synchronized between sttm-web and sttm-desktop. For instance, if a user logs in and marks a shabad as a favourite on sttm-web, this preference will also be reflected in the sttm-desktop app upon logging in. As of now, the 'Favourite shabad' functionality is the only feature implemented in this manner. Moving forward, we plan to implement additional features that can be shared across applications
 
 ## Process of Khalis SSO
-- Khalis App (Sttm-desktop, in this case) sends a request to the **Khalis SSO Service Provider**.
-- Service Provider accepts the request, and redirects to the khalis login page.
-- After successful login, user is redirected back to the **Service Provider** with the **User token**
-- Service Provider sends the **User token** back to the app (Sttm-desktop).
+- The Khalis App (in this case, sttm-desktop) initiates the process by sending a request to the Khalis SSO Service Provider.
+- The Service Provider accepts this request and then redirects the user to the Khalis login page.
+- Upon successful login, the user is redirected back to the Service Provider, along with a User token.
+- The Service Provider then forwards the User token back to the app (sttm-desktop).
 
 ## Deployment link
 
@@ -13,26 +13,26 @@ Khalis SSO service provider: https://serviceprovider.khalis.net
 
 ## Get the user token
 
-**Step 1: Send a login request**
+**Step 1: Sending a Login Request**
 
-To send a login request, redirect the user to <br>
-`https://serviceprovider.khalis.net/login/sso?redirect_url={your app's redirect url}`
+To initiate a login request, redirect the user to the following URL: <br>
+`https://serviceprovider.khalis.net/login/sso?redirect_url={your_app's_redirect_url}`
 
-The redirect url will be redirected to upon succesful login.
+Upon successful login, the user will be redirected to the specified redirect URL.
 
-For example, for sttm-desktop, the redirect url is: `sttm-desktop://login`
+For instance, in the case of sttm-desktop, the redirect URL is: `sttm-desktop://login`
 
-As it is a desktop app, we are using [custom protocol](https://www.electronjs.org/docs/latest/api/protocol) for redirect url in electronjs.
+Since sttm-desktop is a desktop application, we utilize a [custom protocol](https://www.electronjs.org/docs/latest/api/protocol) for the redirect URL, as per the ElectronJS framework.
 <br><br>
 
-**Step 2: Save the user token**
+**Step 2: Saving the User Token**
 
-After the sucesful login, the service provider will go to the redirect url given in step 1.<br>
-It will send the user token in a parameter named `token`
+Following a successful login, the service provider will navigate to the redirect URL specified in Step 1.<br>
+The user token will be transmitted as a parameter named 'token'.
 
-For example, in sttm-desktop the service provider will redirect to `sttm-desktop://login?token={user token here}`
+For instance, in the case of sttm-desktop, the service provider will redirect to the following URL: `sttm-desktop://login?token={user_token_here}`
 
-Get the token from above url, and save it securely within the app.
+Retrieve the token from the above URL and ensure it is securely stored within the app.
 
 ## Logged in user info
 
