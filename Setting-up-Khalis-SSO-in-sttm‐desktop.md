@@ -11,6 +11,8 @@ After logging in with Khalis SSO, users gain access to shared user data, which i
 
 Khalis SSO service provider: https://serviceprovider.khalis.net
 
+(In the code snippets below, the `SP_API` variable would refer to this deployment link)
+
 ## Get the user token
 
 **Step 1: Sending a Login Request**
